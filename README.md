@@ -10,6 +10,12 @@ SwiftUI calendar views for iOS and macOS with event layout and drag-and-drop. Th
 
 Kalends is the calendar engine behind [LawMatic Calendar](https://github.com/lawlabs/lawmatic-calendar-apple), by [LawLabs](https://github.com/lawlabs). The same views exist for Windows in [Kalends.WinUI](https://github.com/lawlabs/kalends-winui).
 
+## Demo
+
+[![Kalends SwiftUI preview: drag a meeting to reschedule it on iPhone](docs/media/kalends-swiftui-preview.gif)](https://github.com/lawlabs/kalends-swiftui/raw/refs/heads/main/docs/media/kalends-swiftui-demo.mp4)
+
+[Watch or download the full 22-second demo (MP4)](https://github.com/lawlabs/kalends-swiftui/raw/refs/heads/main/docs/media/kalends-swiftui-demo.mp4) · Overlapping events, drag-to-reschedule on iPhone, and the same week on Mac.
+
 ![Week view on macOS](docs/images/week-macos-light.png)
 
 <p align="center">
